@@ -1,0 +1,1 @@
+## Explicaciones vinculadas con la plataforma de interoperabilidad
