@@ -1,0 +1,1 @@
+## Explicaciones vinculadas con la implementación y funcionamiento de SOL
